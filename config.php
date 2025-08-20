@@ -2,11 +2,11 @@
    $dbHost = 'Localhost';
    $dbUsername = 'root';
    $dbPassowrd = '';
-   $dbName = 'formulario-gus'
+   $dbName = 'formulario-gus';
 
-   $conexa = new mysqli( $dbHost, $dbUsername, $dbPassowrd, $dbName)
+   $conexao = new mysqli( $dbHost, $dbUsername, $dbPassowrd, $dbName);
 
-   if($conexao->connect_error)
+   if($conexao->connect_errno)
    {
     echo "Erro";
 
